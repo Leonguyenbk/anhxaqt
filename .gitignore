@@ -1,0 +1,54 @@
+# ===================== SYSTEM FILES =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===================== LOGS =====================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===================== ENVIRONMENT =====================
+.env
+*.env
+.env.local
+.env.*.local
+
+# ===================== PYTHON =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+*.mypy_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# ===================== NODE / JAVASCRIPT =====================
+node_modules/
+npm-cache/
+yarn.lock
+.pnpm-debug.log
+
+# ===================== EDITORS / IDE =====================
+.vscode/
+.idea/
+*.iml
+
+# ===================== TEMP / CACHE =====================
+.tmp/
+temp/
+.cache/
+coverage/
+
+# ===================== DATABASE / DATA DUMP =====================
+*.sqlite3
+*.db
+*.sql
+*.bak
